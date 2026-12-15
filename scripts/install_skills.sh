@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Symlink all Software Maestro skills into Codex, Gemini, Antigravity, Claude, and universal runtime dirs
+# Symlink Software Maestro skills into Codex, Antigravity, Gemini, Claude, and universal runtime dirs
 
 set -euo pipefail
 
@@ -10,6 +10,7 @@ TARGET_DIRS=(
   "${HOME}/.codex/skills"
   "${HOME}/.gemini/config/skills"
   "${HOME}/.gemini/skills"
+  "${HOME}/.gemini/config/skills"
 )
 
 # Ensure all target directories exist
@@ -27,4 +28,4 @@ find "${REPO_DIR}" -mindepth 2 -maxdepth 5 -name "SKILL.md" | while read -r skil
   done
 done
 
-echo "✓ All Software Maestro skills successfully installed across Codex, Gemini, Claude, and universal runtime hubs!"
+echo "✓ All Software Maestro skills successfully installed across Codex, Antigravity, Gemini, Claude, and universal runtime hubs!"
