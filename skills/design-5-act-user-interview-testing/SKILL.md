@@ -64,3 +64,19 @@ Do not use this skill for:
 - [ ] Pattern Scorecard Matrix fully populated across all test steps.
 - [ ] Explicit evidence-backed verdicts for all 3 Sprint Questions.
 - [ ] Actionable Go / Pivot / Kill next steps defined.
+## Continuous Customer Problem Interviews
+
+This skill also supports recurring problem interviews when no prototype is ready. Keep the two interview modes distinct:
+
+- **Problem discovery** explores a recent, specific episode in the customer's workflow. Ask what happened, what they were trying to do, what they did next, and what made it difficult. Capture needs, pain points, and desires in the customer's context.
+- **Prototype evaluation** observes a participant trying a concrete task. Do not explain the interface or rescue them from friction.
+
+For problem interviews, start with a broad prompt such as “Tell me about the last time you tried to ___.” Follow the story with neutral probes about sequence, context, workarounds, frequency, consequences, and alternatives. Ask for examples from the past before asking for opinions. Treat stated preferences and future intentions as hypotheses, not behavioral proof.
+
+Avoid common mistakes: pitching the idea, asking “Would you use this?”, leading or compound questions, asking people to predict hypothetical behavior, defending the concept, filling silence, interviewing only enthusiastic or convenient participants, and treating one vivid quote as prevalence evidence. If the participant suggests a feature, ask what prompted the request and what they did before asking for it.
+
+Use research questions to guide what the team needs to learn, then write open interview questions that elicit a real story. Involve the product trio in interviews and synthesis so the customer signal is not filtered through a single “voice of the customer.”
+
+## Research Advocacy
+
+When stakeholders question research time, connect it to a decision and its cost of being wrong. State the decision at risk, the key uncertainty, the evidence already available, the cheapest next learning activity, and the consequence of skipping it. Frame research as a way to reduce decision risk and rework, not as a deliverable or a veto. Recommend the smallest study that can change the decision, and show how findings will be used.
