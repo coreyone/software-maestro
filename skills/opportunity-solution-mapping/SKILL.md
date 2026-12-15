@@ -105,3 +105,15 @@ Before reporting completion, verify against `evals/cases.json`:
 - **Solution Candidates**: Comparative matrix of distinct solutions per opportunity.
 - **Assumption Deconstruction Matrix**: Assumptions categorized by the 5 Risk Dimensions.
 - **Assumption Mapping & Test Plan**: Leap-of-Faith prioritization and concrete experimental test designs.
+
+## Continuous Discovery Operating System
+
+Treat discovery as a recurring team habit, not a phase before delivery. Establish a shared desired outcome and regular customer touchpoints owned by the product trio. Automate repeatable logistics—opt-in participant pool, eligibility and segment tags, scheduling, reminders, consent, secure recording/transcription handling, and follow-up—so recruiting does not depend on one person's memory. Keep customer choice, consent, privacy, and human review in the loop. Automation can arrange and organize research; it cannot replace customer contact or make the team's opportunity judgments.
+
+After each conversation, create an interview snapshot, preserve supporting evidence, and update the experience map and OST. Keep the tree grounded in opportunities the team has heard or observed firsthand. Mark source, segment, confidence, and unresolved questions. Use interviews to discover opportunities, then run small assumption tests to compare solutions. Revisit the tree as evidence changes, and keep a decision log linking evidence to choices.
+
+Fit the cadence to customer access and team capacity. Start with a sustainable recurring rhythm, then improve recruiting and synthesis bottlenecks. Do not treat a weekly interview as proof of saturation or representative prevalence.
+
+## Research Advocacy
+
+To make the case for research, show the decision the team must make, the uncertainty that could change it, the cost of a wrong choice, and the smallest useful research step. Explain how findings will change the OST, solution choice, or next experiment. Report outcomes and decision impact, including when evidence is inconclusive. Avoid framing research as ceremony or a separate team's gate.
