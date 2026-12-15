@@ -12,12 +12,11 @@
 3. **Act 3: Introduce Prototype (5m)**: Set opening scenario.
 4. **Act 4: Tasks & Nudges (30m)**: Think-aloud observations; neutral prompts.
 5. **Act 5: Quick Debrief (5m)**: Holistic value, pricing, and alternative comparison.
-
 ## 3. Story-Based Problem Interviews and Continuous Learning
 
-Learn about a customer's goals and context through concrete past behavior. Invite a recent example, then reconstruct the timeline: trigger, intended outcome, actions, tools and people involved, workarounds, obstacles, and consequences. Probe without introducing the team's solution. Distinguish the research question (what the team needs to learn) from the interview question (what the participant can answer from experience).
+Use interviews to learn about a customer's goals and context through concrete past behavior. Invite a recent example, then reconstruct the timeline: trigger, intended outcome, actions, tools and people involved, workarounds, obstacles, and consequences. Probe for details without introducing the team's solution. Distinguish the research question (what the team needs to learn) from the interview question (what the participant can answer from experience).
 
-After each interview, create an interview snapshot with the story, observed needs/pain points/desires, supporting evidence, and open questions. Synthesize across interviews into an experience map and connect opportunities to the OST when they are relevant to its outcome. Preserve contradictory and segment-specific evidence. Interview frequency is a learning habit, not proof of saturation or representativeness.
+After each interview, write an interview snapshot with the story, observed needs/pain points/desires, supporting evidence, and open questions. Synthesize across interviews into an experience map and connect only firsthand or directly observed opportunities to the OST. Preserve contradictory and segment-specific evidence. Interview frequency is a habit and learning loop, not a quota that proves representativeness.
 
 ### Common Interviewing Mistakes
 
@@ -25,13 +24,13 @@ After each interview, create an interview snapshot with the story, observed need
 - Leading, double-barreled, jargon-heavy, or solution-shaped questions.
 - Accepting feature requests without tracing the underlying need and context.
 - Explaining, defending, or pitching during observation.
-- Relying on memory or paraphrases that erase the evidence.
-- Sampling only easy-to-reach fans and treating qualitative observations as market prevalence.
+- Over-relying on memory, notes that paraphrase away evidence, or isolated anecdotes.
+- Sampling only easy-to-reach fans and treating qualitative frequency as market prevalence.
 - Having one function interview alone and distribute conclusions without shared observation.
 
 ### Research Case
 
-Tie research to an upcoming decision, the uncertainty behind it, the cost of a wrong choice, and the smallest useful evidence-gathering step. Show what changed after learning. Research earns trust when teams close the loop with participants and stakeholders, including when evidence is mixed or inconclusive.
+Tie research to an upcoming decision, the uncertainty behind it, the cost of a wrong bet, and the smallest useful evidence-gathering step. Share what changed in the decision after learning. Research earns trust when teams close the loop with participants and stakeholders, including when evidence is mixed or inconclusive.
 
 ## 4. Further Reading
 
