@@ -62,3 +62,9 @@ Before reporting completion, verify against `evals/cases.json`:
 - **Segment & Revenue Impact Analysis**: Weight by customer tier and ARR risk.
 - **Usefulness Assessment Matrix**: Status across critical user jobs.
 - **Abstract Architecture & Example Implementations**: Ingestion mechanism, synthesis engine, persistence/telemetry model, and exploration interface.
+
+## Research Governance and Decision Advocacy
+
+Use customer research as decision support. For each research question, document the decision it informs, the uncertainty, evidence needed, and smallest useful method. When advocating for research, connect it to customer impact, decision risk, and avoidable rework. Explain limits and uncertainty clearly. Close the loop with participants and stakeholders by sharing what was learned and what changed.
+
+Automate recurring administration where appropriate: consent-based recruiting lists, segment-aware invitations, scheduling, reminders, transcript processing, and routing snapshots to the opportunity repository. Apply access controls and data minimization to recordings and transcripts. Keep human review for participant suitability, sensitive material, and synthesis. AI may organize evidence but must not invent quotes, infer prevalence from anecdote counts, or replace direct customer conversations.
