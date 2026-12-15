@@ -10,7 +10,6 @@ TARGET_DIRS=(
   "${HOME}/.codex/skills"
   "${HOME}/.gemini/config/skills"
   "${HOME}/.gemini/skills"
-  "${HOME}/.gemini/config/skills"
 )
 
 # Ensure all target directories exist
