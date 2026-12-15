@@ -186,3 +186,23 @@ sequenceDiagram
 | **Testing Whole MVPs** | Spending 6 weeks building software just to test if users want a feature. | Conflating delivery with discovery. | Isolate the top Leap-of-Faith assumption and run a 1-day smoke test or prototype test instead. |
 | **Outcome Shifting** | Changing metrics mid-stream when a solution fails to perform. | Lack of strategic commitment to the target outcome. | Lock the root Desired Outcome node; change solutions and opportunities, not the goal. |
 | **The Scribe PM** | PM interviews customers alone and passes notes down to design and engineering. | Siloed functional hierarchy. | Involve Product Designer and Tech Lead in every discovery interview and assumption mapping session. |
+
+## 7. Continuous Discovery as a Repeatable Habit
+
+A sustainable discovery loop links a desired outcome to firsthand customer learning, an evolving opportunity space, multiple solutions, targeted assumption tests, and product decisions. Customer conversations are a keystone habit because direct exposure improves the team's ability to recognize context and use other discovery methods well.
+
+Automate repeatable recruiting and research administration: maintain an opt-in participant pool with relevant segment/context tags, schedule recurring sessions, send reminders, record consent, prepare interview guides, capture notes/transcripts securely, create interview snapshots, and route findings to the experience map and OST. Assign owners for access, synthesis, and follow-up. Add human review for participant selection, sensitive data, AI-generated summaries, and opportunity interpretation. Never use synthetic interviews or AI-generated customer evidence as a substitute for real people.
+
+Each snapshot should retain the episode and context, observed behavior, needs/pain points/desires, evidence, segment, and open questions. The experience map accumulates customer journeys across snapshots. The OST selects opportunities relevant to the outcome. Keep links between source evidence, opportunity, solution, assumption, test, and decision inspectable. Mention counts are signals to investigate, not statistically representative estimates.
+
+## 8. Making the Case for User Research
+
+Advocate through decision quality. Name the upcoming decision, uncertainty, cost of a wrong choice or delayed learning, and smallest study that could change the decision. Connect research to avoided waste and better customer outcomes while stating what the study can and cannot establish. Share findings, implications, and next steps. Close the loop by showing which decision changed or why evidence did not warrant a change.
+
+## 9. Further Reading
+
+- Teresa Torres, [What Are the Best Customer Interview Questions?](https://www.producttalk.org/best-customer-interview-questions/)
+- Teresa Torres, [The Interview Snapshot](https://www.producttalk.org/interview-snapshot/)
+- Teresa Torres, [Customer Recruiting for Continuous Discovery](https://www.producttalk.org/customer-recruiting-article/)
+- Teresa Torres, [Why Product Trios Should Interview Customers Together](https://www.producttalk.org/interview-customers-together/)
+- Teresa Torres, [Don't Use Generative AI to Replace Discovery with Real Humans](https://www.producttalk.org/generative-ai-discovery/)
