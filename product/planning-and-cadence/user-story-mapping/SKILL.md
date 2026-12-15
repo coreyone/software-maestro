@@ -99,3 +99,9 @@ Before reporting completion, verify against `evals/cases.json`:
   - *Slice 2: Next Release / Enhancements*
   - *Slice 3: Future / Edge Variations*
 - **Continuity Walkthrough**: Verification of end-to-end user experience across each slice.
+
+## Connect Story Maps to Discovery
+
+Use the map as a shared conversation about the user's end-to-end experience, not as a feature inventory. Ground the backbone in researched user goals and journey context. Link uncertain tasks and friction points to customer evidence or an explicit learning question. Keep assumptions visible rather than presenting inferred steps as facts.
+
+Use the Opportunity Solution Tree to explore which customer needs matter for a desired outcome, and the story map to understand where those needs occur in the journey and discuss end-to-end slices. The artifacts answer different questions. Link them without collapsing them into one diagram. Test important journey assumptions with customers before treating the map as a commitment. Revisit both as learning changes the team's understanding.
