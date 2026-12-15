@@ -91,3 +91,17 @@ Evaluate core user jobs across product offerings to guide roadmap prioritization
   - **Fully Met (✓)**: Fast, intuitive, zero workarounds required.
   - **Partially Met (~)**: Functional but high friction, confusing UX, or manual export required.
   - **Not Met (✗)**: No capability exists; customers resort to third-party tools or churn.
+
+## 5. Research Use, Automation, and Advocacy
+
+A feedback repository supports discovery; it does not replace direct observation. Link each research question and synthesis to a product decision, desired outcome, customer segment, signal source, and confidence. Preserve traceability from raw evidence to synthesized problem thesis. Separate direct customer evidence from secondhand feedback, internal interpretation, and AI categorization.
+
+A useful case for research states the decision at stake, key uncertainty, cost of a wrong decision, smallest method likely to reduce uncertainty, and how results affect the next step. Report limitations and mixed evidence. Close the loop with participants and stakeholders.
+
+Automate repeatable work such as opt-in participant pool maintenance, segment tagging, scheduling, reminders, consent capture, transcription, draft snapshots, and routing to the OST. Minimize personal data, restrict access, and require human review of participant selection, sensitive content, quotes, and conclusions. Never fabricate interview evidence or use synthetic customers as a substitute for real research.
+
+## 6. Further Reading
+
+- Teresa Torres, [Customer Recruiting for Continuous Discovery](https://www.producttalk.org/customer-recruiting-article/)
+- Teresa Torres, [The Interview Snapshot](https://www.producttalk.org/interview-snapshot/)
+- Teresa Torres, [Don't Use Generative AI to Replace Discovery with Real Humans](https://www.producttalk.org/generative-ai-discovery/)
