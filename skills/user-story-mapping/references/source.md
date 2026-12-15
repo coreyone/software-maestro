@@ -108,3 +108,16 @@ Before finalizing any release slice, "walk the map" left to right:
 | **The Infinite MVP** | Slice 1 includes 5 payment methods, 3 export formats, and custom themes. | Stakeholder fear that Slice 2 will never get funded. | Enforce strict release slicing: Slice 1 is single-path only; all variations move to Slice 2/3. |
 | **Story Map as Static Spec** | Map is created once in Miro/Figma, never updated, and forgotten during sprints. | Treating story mapping as a kickoff document rather than an active collaboration artifact. | Use the story map during sprint refinement and review to track slice progress and adjust scope. |
 | **Horizontal Architecture Silos** | Sprint 1 is pure database tables, Sprint 2 is pure API controllers, Sprint 3 is UI. | Engineering organizing by technical layer rather than user-observable slices. | Convert stories into tracer-bullet vertical slices (DB + API + UI + Tests) spanning each release slice. |
+
+## 7. Story Maps as Collaborative Discovery Artifacts
+
+A story map makes a user's narrative visible so a cross-functional team can discuss the whole experience, shared understanding, and release options. Build the backbone from the user's goal and activities observed in context. Treat the first map as a hypothesis about the journey. Mark evidence, assumptions, segment differences, and unanswered questions. Validate consequential unknowns with customer conversations or prototype tests before using them to anchor scope.
+
+A story map complements an Opportunity Solution Tree. The OST connects a desired outcome to customer opportunities, candidate solutions, and assumption tests. The story map shows where tasks and activities fit in an end-to-end narrative and how a thin release slice supports a complete user goal. Link artifacts by outcome/opportunity and journey step. Do not force the OST hierarchy into the story map or treat every map item as a validated opportunity.
+
+Facilitate mapping as a conversation. Invite participants to describe concrete examples, listen for missing actors and backstage work, and revise the backbone together. Keep the map visible during prioritization, slicing, and delivery reviews. Update it when customer evidence changes the journey or when users cannot achieve their goal in the proposed walking skeleton.
+
+## 8. Further Reading
+
+- Jeff Patton, [User Story Mapping](https://www.jpattonassociates.com/user-story-mapping/)
+- Teresa Torres, [Why There’s No Single “Right” Way to Do Discovery: Part 3](https://www.producttalk.org/no-single-right-way-3/)
