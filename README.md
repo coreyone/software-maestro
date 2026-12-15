@@ -211,3 +211,7 @@ Run automated local evaluation suites across all skills:
 ```bash
 python3 scripts/check_binary_evals.py
 ```
+
+## Codex and Antigravity Installation
+
+The categorized skill folders and the top-level `skills/<skill-name>/` bundles are maintained together. Run `bash scripts/install_skills.sh` to link skills into the local Codex and Antigravity-compatible directories. The installer includes `~/.agents/skills` for Codex and shared Agent Skills discovery, plus `~/.gemini/config/skills` for Antigravity's global skill directory. You can also add `.agents/skills/` to a project to share skills with collaborators. Start a new session or reload skills after installation.
